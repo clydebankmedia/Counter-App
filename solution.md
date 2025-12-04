@@ -33,8 +33,8 @@ JavaScript - script.js
 ```jsx
 // STEP 3
 function incrementCounter() {
-  count += 1;
-  counterDisplay.textContent = count;
+    count += 1;
+    counterDisplay.textContent = count;
 }
 
 incrementBtn.addEventListener('click', incrementCounter);
@@ -50,10 +50,10 @@ JavaScript - script.js
 ```jsx
 // STEP 4
 function decrementCounter() {
-  if (count > 0) {
-    count -= 1;
-    counterDisplay.textContent = count;
-  }
+    if (count > 0) {
+        count -= 1;
+        counterDisplay.textContent = count;
+    }
 }
 
 decrementBtn.addEventListener('click', decrementCounter);
@@ -69,8 +69,8 @@ JavaScript - script.js
 ```jsx
 // STEP 5
 function resetCounter() {
-  count = 0;
-  counterDisplay.textContent = count;
+    count = 0;
+    counterDisplay.textContent = count;
 }
 
 resetBtn.addEventListener('click', resetCounter);
@@ -86,10 +86,10 @@ JavaScript - script.js
 ```jsx
 // STEP 6 additions inside functions
 if (count >= 10) {
-  counterDisplay.classList.add('high-value');
+    counterDisplay.classList.add('high-value');
 }
 if (count < 10) {
-  counterDisplay.classList.remove('high-value');
+    counterDisplay.classList.remove('high-value');
 }
 ```
 </details>   
@@ -114,39 +114,39 @@ counterDisplay.textContent = count;
 
 // STEP 3: Increment the Counter
 function incrementCounter() {
-  count += 1;
-  counterDisplay.textContent = count;
+    count += 1;
+    counterDisplay.textContent = count;
 
-  // STEP 6: Add a Visual Threshold Effect
-  if (count >= 10) {
-    counterDisplay.classList.add("high-value");
-  }
+    // STEP 6: Add a Visual Threshold Effect
+    if (count >= 10) {
+        counterDisplay.classList.add("high-value");
+    }
 }
 
 incrementBtn.addEventListener("click", incrementCounter);
 
 // STEP 4: Decrement the Counter with a Limit
 function decrementCounter() {
-  if (count > 0) {
-    count -= 1;
-    counterDisplay.textContent = count;
+    if (count > 0) {
+        count -= 1;
+        counterDisplay.textContent = count;
 
-    // STEP 6: Remove visual effect when dropping below 10
-    if (count < 10) {
-      counterDisplay.classList.remove("high-value");
+        // STEP 6: Remove visual effect when dropping below 10
+        if (count < 10) {
+            counterDisplay.classList.remove("high-value");
+        }
     }
-  }
 }
 
 decrementBtn.addEventListener("click", decrementCounter);
 
 // STEP 5: Reset the Counter
 function resetCounter() {
-  count = 0;
-  counterDisplay.textContent = count;
+    count = 0;
+    counterDisplay.textContent = count;
 
-  // STEP 6: Remove visual effect when resetting
-  counterDisplay.classList.remove("high-value");
+    // STEP 6: Remove visual effect when resetting
+    counterDisplay.classList.remove("high-value");
 }
 
 resetBtn.addEventListener("click", resetCounter);
